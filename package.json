@@ -1,0 +1,23 @@
+{
+  "name": "shutter-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline retimed render diagnostics with replayable Knolo evidence",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test.mjs && node report.mjs --check && node proof.mjs check",
+    "proof": "node proof.mjs check"
+  },
+  "devDependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/exchange": "0.1.1",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2"
+  }
+}
