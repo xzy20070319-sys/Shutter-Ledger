@@ -1,0 +1,17 @@
+{
+  "sourceFPS": [24000, 1001],
+  "outputFPS": [25, 1],
+  "speed": [1, 1],
+  "anchor": 1001,
+  "outputs": 2,
+  "taps": [[-1, 4], [1, 4]],
+  "shot": "glass",
+  "view": "L",
+  "revision": "v7",
+  "inventory": [
+    {"shot": "glass", "view": "R", "revision": "v7", "frame": 1000},
+    {"shot": "glass", "view": "L", "revision": "v7", "frame": 1001},
+    {"shot": "glass", "view": "L", "revision": "v7", "frame": 1002},
+    {"shot": "glass", "view": "L", "revision": "v6", "frame": 1003}
+  ]
+}
