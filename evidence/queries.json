@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "handles",
+    "query": "missing shutter handles",
+    "receiptId": "qr_643b5d23cd5b48c6afd5f628",
+    "objectId": "sha256-0f463ecb1c56bdf9375875eefbacb9006927d17632517565b301f2f43313e712"
+  },
+  {
+    "slug": "cadence",
+    "query": "exact cadence sample weights",
+    "receiptId": "qr_c63d85353b24402c8e4cc2c2",
+    "objectId": "sha256-915016fb6a22fb44c89e566e428fb1d9cca290dc7fb8159c17fb03b9e2fe3bba"
+  },
+  {
+    "slug": "identity",
+    "query": "wrong eye stale revision",
+    "receiptId": "qr_deb7dcfd2e814ece8833e95e",
+    "objectId": "sha256-955c47d370582dec0c436a0aad4e60e2ed81a47c52546778865d3dbfa3938326"
+  },
+  {
+    "slug": "reverse",
+    "query": "reverse playback freeze exceptions",
+    "receiptId": "qr_6e82c0013ed3478a9a91372b",
+    "objectId": "sha256-fad4a1d5c59c898f248f23c3234b48ce035defa315303717849108dbef62fe45"
+  }
+]
